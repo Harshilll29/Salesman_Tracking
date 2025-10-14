@@ -95,8 +95,8 @@ We welcome contributions\! If you have suggestions or want to improve the app, p
 
 ## ✉️ Contact
 
-Project Link: [https://github.com/Harshilll29/Salesman\_Tracking](https://github.com/Harshilll29/Salesman_Tracking)
+LinkedIn: [Harshil Joshi](https://www.linkedin.com/in/harshil-joshi-/)
 
-**GitHub Profile** – [Harshilll29](https://github.com/Harshilll29)
+GitHub: [Harshilll29](https://github.com/Harshilll29)
 
 Email: [harshiljoshi525@gmail.com](harshiljoshi525@gmail.com)
